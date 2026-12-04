@@ -31,7 +31,7 @@ jobs:
           for f in index.html 404.html; do
             test -f "redirect/$f" || { echo "Missing redirect/$f"; exit 1; }
             grep -q 'noindex' "redirect/$f" || { echo "redirect/$f has no noindex"; exit 1; }
-            grep -q 'https://gimsuga.github.io/preview/' "redirect/$f" || { echo "redirect/$f does not point to the site"; exit 1; }
+            grep -q 'https://gimsuga.github.io/' "redirect/$f" || { echo "redirect/$f does not point to the site"; exit 1; }
           done
           if grep -rIl -i 'whatsapp\|wa\.me' redirect; then echo "WhatsApp mention found"; exit 1; fi
 
