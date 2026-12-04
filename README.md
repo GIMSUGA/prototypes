@@ -1,7 +1,7 @@
 # GIMSUGA Ebonyi State chapter: website prototype
 
 > **Retired 1 November 2026.** The demo is no longer published. Every address under
-> https://gimsuga.github.io/prototypes/, old links included, now sends visitors to the chapter's own site
+> https://gimsuga.github.io/prototypes/, old links included, now sends visitors to the chapter's live site
 > (`redirect/`, published by `.github/workflows/pages.yml`). The demo's source below is kept so it can be
 > rebuilt if the chapter ever looks at the paid version again: restore the Hugo build steps from the
 > workflow's history.
@@ -13,7 +13,8 @@ the public (each with its own page). Members sign in to see every member's busin
 links, registrations to check, drafts waiting for a second officer, and taking a business down. Register
 shows the page a new member reaches from their personal link; there is no public application form.
 
-Live at https://gimsuga.github.io/prototypes/ (hidden from search engines).
+Not published. https://gimsuga.github.io/prototypes/ now redirects to the chapter's live site at
+https://gimsuga.github.io/ (the chapter site went live 2026-12-04). This repository is archived.
 
 ## Rules for everything in this repository
 
